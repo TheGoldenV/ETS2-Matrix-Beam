@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- ETS2LA plugin: Matrix Beam. The map rule for matrix_standalone.dll (Local\ETS2LA_MatrixRoads_v1) and the settings page. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>0.4.0</Version>
+    <!-- no paths from the machine it was built on in the DLL -->
+    <DebugType>none</DebugType>
+    <PathMap>$(MSBuildProjectDirectory)=/plugin</PathMap>
+    <AssemblyName>MatrixBeam</AssemblyName>
+    <RootNamespace>MatrixBeam</RootNamespace>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <SupportedOSPlatformVersion>10.0</SupportedOSPlatformVersion>
+    <NoWarn>$(NoWarn);CA1416</NoWarn>
+    <!-- Builds against the ETS2LA you already have installed. -->
+    <ETS2LADir>$(LOCALAPPDATA)\ETS2LA\current</ETS2LADir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="MapRule.cs;Blocks.cs;SettingsFile.cs;MapSource.cs;Plugin.cs;Adjustments.cs;TruckCheck.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="$(ETS2LADir)\ETS2LA.*.dll;$(ETS2LADir)\TruckLib*.dll">
+      <Private>false</Private>
+    </Reference>
+    <!-- The Adjustments page is a Blazor component; the types must be ETS2LA's own, so none of these is copied next to the plugin. -->
+    <Reference Include="$(ETS2LADir)\Microsoft.AspNetCore.Components.dll">
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

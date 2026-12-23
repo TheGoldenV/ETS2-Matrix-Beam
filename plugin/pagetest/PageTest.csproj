@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Checks the plugin's Adjustments page without running ETS2LA: the route the Plugin Manager looks for, a real
+       render with ETS2LA's own Switch, Slider and SectionTitle, and that each control changes only one key of the settings file. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <NoWarn>$(NoWarn);CA1416;CS8321</NoWarn>
+    <ETS2LADir>$(LOCALAPPDATA)\ETS2LA\current</ETS2LADir>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <Reference Include="MatrixBeam"><HintPath>..\bin\Release\net10.0\MatrixBeam.dll</HintPath></Reference>
+    <Reference Include="$(ETS2LADir)\ETS2LA.*.dll"><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>

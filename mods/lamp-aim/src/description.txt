@@ -1,0 +1,11 @@
+Part of Matrix Beam for ETS2 (needs its game plugin, matrix_standalone.dll).
+
+Re-aims the Scania S (2016) headlights, standard and LED, so that both lamps
+point the same way: 3 degrees down, no roll, turned in slightly so the beams
+cross 70 m ahead. In the stock game the two lamps point 7 degrees apart, and
+the dark box around a car would have to be several times wider than the car.
+
+Both the high and the low beam are re-aimed. Turn the mod off to get the
+stock aim back.
+
+Made from the game's own headlight files. (c) SCS Software.

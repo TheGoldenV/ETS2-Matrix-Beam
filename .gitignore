@@ -1,0 +1,15 @@
+bin/
+obj/
+*.obj
+*.exe
+*.dll
+*.exp
+*.lib
+*.res
+*.pdb
+*.scs
+*.log
+*.dxbc
+*.asm
+sa_appdata/
+__pycache__/

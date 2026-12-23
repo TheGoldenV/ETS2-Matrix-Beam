@@ -1,0 +1,10 @@
+Part of Matrix Beam for ETS2 (needs its game plugin, matrix_standalone.dll).
+
+The game's high-beam light picture at a higher resolution, reaching a little
+further to the sides, with a hidden mark so that the game plugin can find it
+and draw the dark boxes into it.
+
+On its own it only makes the high beam a little wider. It is used by every
+truck, not only the Scania S.
+
+Made from the game's own light picture. (c) SCS Software.
