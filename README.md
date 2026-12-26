@@ -7,7 +7,7 @@ A matrix high beam for the **Scania S**. Keep the high beam on at night: every v
 
 This is an independent, third-party project. It is not made, endorsed or supported by the ETS2LA team or SCS Software. Please report problems [here](../../issues), not to them.
 
-**Status: beta.** Earlier builds have been driven by one person on one PC. Version 0.4.0 itself has passed its offline tests but **has not been run in the game yet**: how it loads the headlight shader is new. If the game does not start or looks wrong, delete `matrix_standalone.dll` from the game's `plugins` folder and everything is as before. Single player only: do not use it with TruckersMP.
+**Status: beta.** Version 0.4.0 has been driven for several hours by one person on one PC. Extra cab lights are untested. If the game does not start or looks wrong, delete `matrix_standalone.dll` from the game's `plugins` folder and everything is as before. Single player only: do not use it with TruckersMP.
 
 ## What it does
 
